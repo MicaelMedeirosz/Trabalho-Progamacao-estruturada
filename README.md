@@ -4,6 +4,12 @@
 
 Projeto acadêmico desenvolvido em linguagem C para a disciplina de Programação Estruturada. O sistema permite o gerenciamento de uma biblioteca universitária: cadastro de livros e usuários, registro de empréstimos e devoluções, listagens, buscas sequenciais e binárias, ordenação, persistência em arquivos de texto e binário, relatório de desempenho, controle de atrasos e multas, e histórico de empréstimos por usuário.
 
+## Destaques técnicos
+
+- Estruturas de dados em C, alocação dinâmica de memória e organização modular.
+- Busca sequencial e binária, Bubble Sort e Selection Sort.
+- Persistência em arquivos de texto e binários, com relatórios de desempenho.
+
 ## Funcionalidades
 
 ### Parte 1 (já existentes)
